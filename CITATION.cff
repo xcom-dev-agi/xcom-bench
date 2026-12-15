@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: >-
+  If you use the XCOM benchmark protocols or result receipts, cite this repository.
+title: XCOM Bench — Preregistered Evaluation Protocols and Result Receipts
+authors:
+  - family-names: Oldenburger
+    given-names: Peter W.
+    orcid: https://orcid.org/0009-0001-9810-2413
+version: 1.0.0
+date-released: 2026-12-15
+license: CC-BY-4.0
+keywords:
+  - reproducibility
+  - benchmark
+  - preregistration
+  - llm-evaluation
