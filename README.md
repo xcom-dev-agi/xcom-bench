@@ -1,6 +1,6 @@
 # XCOM Bench — preregistered evaluation harness
 
-[![verify-pack](https://github.com/jedi-xcom-dev/gh-xcom-bench/actions/workflows/verify-protocol.yml/badge.svg)](https://github.com/jedi-xcom-dev/gh-xcom-bench/actions/workflows/verify-protocol.yml)
+[![verify-pack](https://github.com/xcom-dev-agi/gh-xcom-bench/actions/workflows/verify-protocol.yml/badge.svg)](https://github.com/xcom-dev-agi/gh-xcom-bench/actions/workflows/verify-protocol.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25227796.svg)](https://doi.org/10.5281/zenodo.25227796)
 
 Preregistered benchmark instrument for the AIX Juice ladder: models, task sets, scoring
