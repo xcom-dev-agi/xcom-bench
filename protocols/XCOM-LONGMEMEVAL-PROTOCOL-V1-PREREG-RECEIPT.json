@@ -1,0 +1,12 @@
+{
+  "kind": "protocol-hash-lock",
+  "protocol": "XCOM-LONGMEMEVAL-PROTOCOL-V1-PREREG.md",
+  "version": "1.0.0-PROTOCOL-DRAFT",
+  "sha256": "d1f8449e41c64cf7dbaa59fbbe2eeca94ed6043e01cfe96bc41aee1c236e0f52",
+  "sha16": "d1f8449e41c64cf7",
+  "locked_utc": "2026-12-15T06:49:15Z",
+  "locked_by": "AGENT-AIX run_id 248f237e (controller-approved wave-1)",
+  "campaign": "LongMemEval augmented-vs-baseline (arms A0-A5)",
+  "rule": "Any execution of arm A0-A5 against a protocol whose sha256 does not match the locked protocol file is an unpreregistered run; results from such a run carry grade UNPREREGISTERED and are not flagship-eligible.",
+  "note": "No LongMemEval result may be published before an execute-receipt binds the run-output sha256 to this lock."
+}
