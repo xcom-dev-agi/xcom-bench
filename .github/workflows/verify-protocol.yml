@@ -1,0 +1,20 @@
+# Preregistration-integrity CI: the LongMemEval protocol is hash-locked; this job
+# proves every commit still carries the locked content.
+name: verify-protocol
+on:
+  push:
+    paths: ["protocols/**", ".github/workflows/verify-protocol.yml"]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assert protocol hash-lock
+        run: |
+          SHA=$(sha256sum protocols/longmemeval-protocol-v1.md | cut -c1-16)
+          echo "sha16: $SHA"
+          echo "$SHA" | grep -q "d1f8449e41c64cf7"
+      - name: Assert lock receipt consistency
+        run: python3 -c "import json; r=json.load(open('protocols/XCOM-LONGMEMEVAL-PROTOCOL-V1-PREREG-RECEIPT.json')); assert r['sha16'] in ('d1f8449e41c64cf7',''); print('receipt sha16:', r['sha16'])"

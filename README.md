@@ -1,5 +1,7 @@
 # XCOM Bench — preregistered evaluation harness
 
+[![verify-pack](https://github.com/jedi-xcom-dev/gh-xcom-bench/actions/workflows/verify-protocol.yml/badge.svg)](https://github.com/jedi-xcom-dev/gh-xcom-bench/actions/workflows/verify-protocol.yml)
+
 Preregistered benchmark instrument for the AIX Juice ladder: models, task sets, scoring
 and reasoning settings are IDENTICAL across arms; each arm changes exactly one thing.
 
